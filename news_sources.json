@@ -110,7 +110,7 @@
     "key": "citizen-tv-kenya-ke",
     "note": "Link swapped in from Famelack candidates 2026-10; verify broadcaster.",
     "replacement_found": false,
-    "searched_at": "2026-12-02T07:12:30+00:00",
+    "searched_at": "2026-12-03T11:59:25+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -180,18 +180,16 @@
   },
   {
     "name": "Ekattor TV Bangladesh",
-    "url": "https://www.youtube.com/watch?v=fnIr_EbK6PM",
+    "url": "https://www.youtube.com/watch?v=61AzOPSbhJg",
     "channel_id": "UCtqvtAVmad5zywaziN6CbfA",
     "language": "bn",
     "region": "asia",
     "country": "bd",
     "favorite": false,
-    "status": "dead",
-    "dead_url": "https://www.youtube.com/watch?v=11yXtoPjri8",
-    "replacement_found": false,
-    "key": "ekattor-tv-bangladesh-bd",
-    "searched_at": "2026-12-02T07:12:30+00:00",
-    "status_reason": "broadcast ended"
+    "status": "live",
+    "dead_url": "https://www.youtube.com/watch?v=fnIr_EbK6PM",
+    "replacement_found": true,
+    "key": "ekattor-tv-bangladesh-bd"
   },
   {
     "name": "France 24",
@@ -222,7 +220,7 @@
   },
   {
     "name": "KBS",
-    "url": "https://www.youtube.com/watch?v=O44-Vs3TEwo",
+    "url": "https://www.youtube.com/watch?v=CyO839Q7nqY",
     "channel_id": "UCcQTRi69dsVYHN3exePtZ1A",
     "language": "ko",
     "region": "asia",
@@ -230,7 +228,7 @@
     "favorite": false,
     "note": "Verify this is Korean-language, not KBS World English Link swapped in from Famelack candidates 2026-10; verify broadcaster.",
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=Ql4Kuaa7ZI4",
+    "dead_url": "https://www.youtube.com/watch?v=O44-Vs3TEwo",
     "key": "kbs-kr",
     "replacement_found": true
   },
@@ -285,7 +283,7 @@
     "dead_url": "https://www.youtube.com/watch?v=NTwyipJrdPM",
     "replacement_found": false,
     "key": "m1-hungary-hu",
-    "searched_at": "2026-12-02T07:12:30+00:00",
+    "searched_at": "2026-12-03T11:59:25+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -354,14 +352,14 @@
   },
   {
     "name": "NBC News Now",
-    "url": "https://www.youtube.com/watch?v=HcrlHjeZl34",
+    "url": "https://www.youtube.com/watch?v=ZYmuT63cguU",
     "channel_id": "UCeY0bbntWzzVIaj2z3QigXg",
     "language": "en",
     "region": "us",
     "country": "us",
     "favorite": false,
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=nbMuqzlWh6o",
+    "dead_url": "https://www.youtube.com/watch?v=HcrlHjeZl34",
     "replacement_found": true,
     "key": "nbc-news-now-us"
   },
@@ -526,14 +524,14 @@
   },
   {
     "name": "1+1 Ukraine",
-    "url": "https://www.youtube.com/watch?v=K9BPJwW0i8g",
+    "url": "https://www.youtube.com/watch?v=AiSvmnJQ3Dk",
     "channel_id": "UC4simUfklnTFPS-FrbTnZPg",
     "language": "uk",
     "region": "europe",
     "country": "ua",
     "favorite": false,
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=FCW6SBi07-c",
+    "dead_url": "https://www.youtube.com/watch?v=K9BPJwW0i8g",
     "replacement_found": true,
     "key": "1-1-ukraine-ua",
     "embed": "channel"
@@ -583,11 +581,12 @@
     "region": "us",
     "country": "us",
     "favorite": false,
-    "status": "live",
+    "status": "dead",
     "dead_url": "https://www.youtube.com/watch?v=3fig38huSmc",
-    "replacement_found": true,
+    "replacement_found": false,
     "key": "cbs-news-us",
-    "embed": "channel"
+    "searched_at": "2026-12-03T11:59:25+00:00",
+    "status_reason": "broadcast ended"
   },
   {
     "name": "ABC News",
