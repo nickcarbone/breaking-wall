@@ -110,7 +110,7 @@
     "key": "citizen-tv-kenya-ke",
     "note": "Link swapped in from Famelack candidates 2026-10; verify broadcaster.",
     "replacement_found": false,
-    "searched_at": "2026-12-05T18:22:34+00:00",
+    "searched_at": "2026-12-06T18:09:59+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -220,7 +220,7 @@
   },
   {
     "name": "KBS",
-    "url": "https://www.youtube.com/watch?v=vYHn7fI4two",
+    "url": "https://www.youtube.com/watch?v=7ai6ku4fXYE",
     "channel_id": "UCcQTRi69dsVYHN3exePtZ1A",
     "language": "ko",
     "region": "asia",
@@ -228,7 +228,7 @@
     "favorite": false,
     "note": "Verify this is Korean-language, not KBS World English Link swapped in from Famelack candidates 2026-10; verify broadcaster.",
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=xz1UNxd8m3E",
+    "dead_url": "https://www.youtube.com/watch?v=vYHn7fI4two",
     "key": "kbs-kr",
     "replacement_found": true
   },
@@ -283,7 +283,7 @@
     "dead_url": "https://www.youtube.com/watch?v=NTwyipJrdPM",
     "replacement_found": false,
     "key": "m1-hungary-hu",
-    "searched_at": "2026-12-05T18:22:34+00:00",
+    "searched_at": "2026-12-06T18:09:59+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -532,7 +532,7 @@
     "dead_url": "https://www.youtube.com/watch?v=K9BPJwW0i8g",
     "replacement_found": false,
     "key": "1-1-ukraine-ua",
-    "searched_at": "2026-12-05T18:22:34+00:00",
+    "searched_at": "2026-12-06T18:09:59+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -580,10 +580,12 @@
     "region": "us",
     "country": "us",
     "favorite": false,
-    "status": "live",
+    "status": "dead",
     "dead_url": "https://www.youtube.com/watch?v=LENEVcqOZLw",
-    "replacement_found": true,
-    "key": "cbs-news-us"
+    "replacement_found": false,
+    "key": "cbs-news-us",
+    "searched_at": "2026-12-06T18:09:59+00:00",
+    "status_reason": "broadcast ended"
   },
   {
     "name": "ABC News",
