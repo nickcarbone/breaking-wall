@@ -189,8 +189,7 @@
     "status": "live",
     "dead_url": "https://www.youtube.com/watch?v=we-X2YVtiSk",
     "replacement_found": true,
-    "key": "ekattor-tv-bangladesh-bd",
-    "embed": "channel"
+    "key": "ekattor-tv-bangladesh-bd"
   },
   {
     "name": "France 24",
@@ -221,7 +220,7 @@
   },
   {
     "name": "KBS",
-    "url": "https://www.youtube.com/watch?v=8rUWqqH3mbs",
+    "url": "https://www.youtube.com/watch?v=e4dPDDaFWt8",
     "channel_id": "UCcQTRi69dsVYHN3exePtZ1A",
     "language": "ko",
     "region": "asia",
@@ -229,7 +228,7 @@
     "favorite": false,
     "note": "Verify this is Korean-language, not KBS World English Link swapped in from Famelack candidates 2026-10; verify broadcaster.",
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=CTtjz4jJypQ",
+    "dead_url": "https://www.youtube.com/watch?v=8rUWqqH3mbs",
     "key": "kbs-kr",
     "replacement_found": true
   },
@@ -353,14 +352,14 @@
   },
   {
     "name": "NBC News Now",
-    "url": "https://www.youtube.com/watch?v=WIADwJfzc90",
+    "url": "https://www.youtube.com/watch?v=YW-ZH8IGBt8",
     "channel_id": "UCeY0bbntWzzVIaj2z3QigXg",
     "language": "en",
     "region": "us",
     "country": "us",
     "favorite": false,
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=xZEcWK5nezA",
+    "dead_url": "https://www.youtube.com/watch?v=WIADwJfzc90",
     "replacement_found": true,
     "key": "nbc-news-now-us"
   },
@@ -413,8 +412,7 @@
     "status": "live",
     "dead_url": "https://www.youtube.com/watch?v=OAoLGxrlBPY",
     "replacement_found": true,
-    "key": "radio-france-internationale-fr",
-    "embed": "channel"
+    "key": "radio-france-internationale-fr"
   },
   {
     "name": "T13",
@@ -531,11 +529,12 @@
     "region": "europe",
     "country": "ua",
     "favorite": false,
-    "status": "live",
+    "status": "dead",
     "dead_url": "https://www.youtube.com/watch?v=Wc7AYsZbaVE",
-    "replacement_found": true,
+    "replacement_found": false,
     "key": "1-1-ukraine-ua",
-    "embed": "channel"
+    "searched_at": "2026-12-16T19:36:19+00:00",
+    "status_reason": "broadcast ended"
   },
   {
     "name": "Espreso",
@@ -576,14 +575,14 @@
   },
   {
     "name": "CBS News",
-    "url": "https://www.youtube.com/watch?v=Zy8um6RRITs",
+    "url": "https://www.youtube.com/watch?v=5VnRL7d_SHM",
     "channel_id": "UC8p1vwvWtl6T73JiExfWs1g",
     "language": "en",
     "region": "us",
     "country": "us",
     "favorite": false,
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=YTdx0egermA",
+    "dead_url": "https://www.youtube.com/watch?v=Zy8um6RRITs",
     "replacement_found": true,
     "key": "cbs-news-us",
     "embed": "channel"
