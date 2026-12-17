@@ -110,7 +110,7 @@
     "key": "citizen-tv-kenya-ke",
     "note": "Link swapped in from Famelack candidates 2026-10; verify broadcaster.",
     "replacement_found": false,
-    "searched_at": "2026-12-16T04:30:55+00:00",
+    "searched_at": "2026-12-17T16:00:05+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -283,7 +283,7 @@
     "dead_url": "https://www.youtube.com/watch?v=NTwyipJrdPM",
     "replacement_found": false,
     "key": "m1-hungary-hu",
-    "searched_at": "2026-12-16T04:30:55+00:00",
+    "searched_at": "2026-12-17T16:00:05+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -347,19 +347,18 @@
     "status": "live",
     "dead_url": "https://www.youtube.com/watch?v=j2RqN0b3-7A",
     "replacement_found": true,
-    "key": "canal-8-costa-rica-cr",
-    "embed": "channel"
+    "key": "canal-8-costa-rica-cr"
   },
   {
     "name": "NBC News Now",
-    "url": "https://www.youtube.com/watch?v=YW-ZH8IGBt8",
+    "url": "https://www.youtube.com/watch?v=bttZk8G56Tc",
     "channel_id": "UCeY0bbntWzzVIaj2z3QigXg",
     "language": "en",
     "region": "us",
     "country": "us",
     "favorite": false,
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=WIADwJfzc90",
+    "dead_url": "https://www.youtube.com/watch?v=YW-ZH8IGBt8",
     "replacement_found": true,
     "key": "nbc-news-now-us"
   },
@@ -396,10 +395,12 @@
     "region": "europe",
     "country": "at",
     "favorite": false,
-    "status": "live",
+    "status": "dead",
     "dead_url": "https://www.youtube.com/watch?v=oZVJoFj12qY",
-    "replacement_found": true,
-    "key": "oe24-at"
+    "replacement_found": false,
+    "key": "oe24-at",
+    "searched_at": "2026-12-17T16:00:05+00:00",
+    "status_reason": "broadcast ended"
   },
   {
     "name": "Radio France Internationale",
@@ -533,7 +534,7 @@
     "dead_url": "https://www.youtube.com/watch?v=Wc7AYsZbaVE",
     "replacement_found": false,
     "key": "1-1-ukraine-ua",
-    "searched_at": "2026-12-16T19:36:19+00:00",
+    "searched_at": "2026-12-17T16:00:05+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -575,17 +576,16 @@
   },
   {
     "name": "CBS News",
-    "url": "https://www.youtube.com/watch?v=5VnRL7d_SHM",
+    "url": "https://www.youtube.com/watch?v=vF3SVtOAAJw",
     "channel_id": "UC8p1vwvWtl6T73JiExfWs1g",
     "language": "en",
     "region": "us",
     "country": "us",
     "favorite": false,
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=Zy8um6RRITs",
+    "dead_url": "https://www.youtube.com/watch?v=5VnRL7d_SHM",
     "replacement_found": true,
-    "key": "cbs-news-us",
-    "embed": "channel"
+    "key": "cbs-news-us"
   },
   {
     "name": "ABC News",
