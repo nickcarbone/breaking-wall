@@ -110,7 +110,7 @@
     "key": "citizen-tv-kenya-ke",
     "note": "Link swapped in from Famelack candidates 2026-10; verify broadcaster.",
     "replacement_found": false,
-    "searched_at": "2026-12-19T15:08:21+00:00",
+    "searched_at": "2026-12-20T15:25:09+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -180,14 +180,14 @@
   },
   {
     "name": "Ekattor TV Bangladesh",
-    "url": "https://www.youtube.com/watch?v=bDQCnQgRdeQ",
+    "url": "https://www.youtube.com/watch?v=znGdUH6djtI",
     "channel_id": "UCtqvtAVmad5zywaziN6CbfA",
     "language": "bn",
     "region": "asia",
     "country": "bd",
     "favorite": false,
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=we-X2YVtiSk",
+    "dead_url": "https://www.youtube.com/watch?v=bDQCnQgRdeQ",
     "replacement_found": true,
     "key": "ekattor-tv-bangladesh-bd"
   },
@@ -220,7 +220,7 @@
   },
   {
     "name": "KBS",
-    "url": "https://www.youtube.com/watch?v=dWe54sS4i1o",
+    "url": "https://www.youtube.com/watch?v=Kz4zDUeeLQs",
     "channel_id": "UCcQTRi69dsVYHN3exePtZ1A",
     "language": "ko",
     "region": "asia",
@@ -228,7 +228,7 @@
     "favorite": false,
     "note": "Verify this is Korean-language, not KBS World English Link swapped in from Famelack candidates 2026-10; verify broadcaster.",
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=fx4ZmbgoLOQ",
+    "dead_url": "https://www.youtube.com/watch?v=dWe54sS4i1o",
     "key": "kbs-kr",
     "replacement_found": true
   },
@@ -283,7 +283,7 @@
     "dead_url": "https://www.youtube.com/watch?v=NTwyipJrdPM",
     "replacement_found": false,
     "key": "m1-hungary-hu",
-    "searched_at": "2026-12-19T15:08:21+00:00",
+    "searched_at": "2026-12-20T15:25:09+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -338,16 +338,17 @@
   },
   {
     "name": "Canal 8 Costa Rica",
-    "url": "https://www.youtube.com/watch?v=3NwQsBykHJM",
+    "url": "https://www.youtube.com/watch?v=m7iZfhD4iKY",
     "channel_id": "UCILU2ghO8GrOeB-zo93eYdA",
     "language": "es",
     "region": "latam",
     "country": "cr",
     "favorite": false,
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=j2RqN0b3-7A",
+    "dead_url": "https://www.youtube.com/watch?v=3NwQsBykHJM",
     "replacement_found": true,
-    "key": "canal-8-costa-rica-cr"
+    "key": "canal-8-costa-rica-cr",
+    "embed": "channel"
   },
   {
     "name": "NBC News Now",
@@ -522,14 +523,14 @@
   },
   {
     "name": "1+1 Ukraine",
-    "url": "https://www.youtube.com/watch?v=qqq76ZgqKDQ",
+    "url": "https://www.youtube.com/watch?v=uByvKGE6XUk",
     "channel_id": "UC4simUfklnTFPS-FrbTnZPg",
     "language": "uk",
     "region": "europe",
     "country": "ua",
     "favorite": false,
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=eGswMLL44nw",
+    "dead_url": "https://www.youtube.com/watch?v=qqq76ZgqKDQ",
     "replacement_found": true,
     "key": "1-1-ukraine-ua",
     "embed": "channel"
@@ -583,7 +584,7 @@
     "dead_url": "https://www.youtube.com/watch?v=vF3SVtOAAJw",
     "replacement_found": false,
     "key": "cbs-news-us",
-    "searched_at": "2026-12-19T15:08:21+00:00",
+    "searched_at": "2026-12-20T15:25:09+00:00",
     "status_reason": "broadcast ended"
   },
   {
