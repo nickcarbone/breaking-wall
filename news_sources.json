@@ -110,7 +110,7 @@
     "key": "citizen-tv-kenya-ke",
     "note": "Link swapped in from Famelack candidates 2026-10; verify broadcaster.",
     "replacement_found": false,
-    "searched_at": "2026-12-22T17:09:51+00:00",
+    "searched_at": "2026-12-23T16:50:06+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -220,7 +220,7 @@
   },
   {
     "name": "KBS",
-    "url": "https://www.youtube.com/watch?v=odhAIMZuEvU",
+    "url": "https://www.youtube.com/watch?v=qiz_p0miHgo",
     "channel_id": "UCcQTRi69dsVYHN3exePtZ1A",
     "language": "ko",
     "region": "asia",
@@ -228,9 +228,10 @@
     "favorite": false,
     "note": "Verify this is Korean-language, not KBS World English Link swapped in from Famelack candidates 2026-10; verify broadcaster.",
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=Kz4zDUeeLQs",
+    "dead_url": "https://www.youtube.com/watch?v=odhAIMZuEvU",
     "key": "kbs-kr",
-    "replacement_found": true
+    "replacement_found": true,
+    "embed": "channel"
   },
   {
     "name": "Kompas TV",
@@ -283,7 +284,7 @@
     "dead_url": "https://www.youtube.com/watch?v=NTwyipJrdPM",
     "replacement_found": false,
     "key": "m1-hungary-hu",
-    "searched_at": "2026-12-22T17:09:51+00:00",
+    "searched_at": "2026-12-23T16:50:06+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -352,14 +353,14 @@
   },
   {
     "name": "NBC News Now",
-    "url": "https://www.youtube.com/watch?v=k0GEj6r44RI",
+    "url": "https://www.youtube.com/watch?v=PrbfQAH9cuI",
     "channel_id": "UCeY0bbntWzzVIaj2z3QigXg",
     "language": "en",
     "region": "us",
     "country": "us",
     "favorite": false,
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=71caGQQY6kM",
+    "dead_url": "https://www.youtube.com/watch?v=k0GEj6r44RI",
     "replacement_found": true,
     "key": "nbc-news-now-us",
     "embed": "channel"
@@ -534,7 +535,7 @@
     "dead_url": "https://www.youtube.com/watch?v=qqq76ZgqKDQ",
     "replacement_found": false,
     "key": "1-1-ukraine-ua",
-    "searched_at": "2026-12-22T17:09:51+00:00",
+    "searched_at": "2026-12-23T16:50:06+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -586,7 +587,7 @@
     "dead_url": "https://www.youtube.com/watch?v=RJz_Fy8L36s",
     "replacement_found": false,
     "key": "cbs-news-us",
-    "searched_at": "2026-12-22T17:09:51+00:00",
+    "searched_at": "2026-12-23T16:50:06+00:00",
     "status_reason": "broadcast ended"
   },
   {
