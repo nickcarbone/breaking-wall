@@ -110,7 +110,7 @@
     "key": "citizen-tv-kenya-ke",
     "note": "Link swapped in from Famelack candidates 2026-10; verify broadcaster.",
     "replacement_found": false,
-    "searched_at": "2026-12-27T16:33:53+00:00",
+    "searched_at": "2026-12-28T20:17:04+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -220,7 +220,7 @@
   },
   {
     "name": "KBS",
-    "url": "https://www.youtube.com/watch?v=3DUQp0UFqTA",
+    "url": "https://www.youtube.com/watch?v=onDt6ZjespM",
     "channel_id": "UCcQTRi69dsVYHN3exePtZ1A",
     "language": "ko",
     "region": "asia",
@@ -228,7 +228,7 @@
     "favorite": false,
     "note": "Verify this is Korean-language, not KBS World English Link swapped in from Famelack candidates 2026-10; verify broadcaster.",
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=efAzGT04550",
+    "dead_url": "https://www.youtube.com/watch?v=3DUQp0UFqTA",
     "key": "kbs-kr",
     "replacement_found": true
   },
@@ -283,7 +283,7 @@
     "dead_url": "https://www.youtube.com/watch?v=NTwyipJrdPM",
     "replacement_found": false,
     "key": "m1-hungary-hu",
-    "searched_at": "2026-12-27T16:33:53+00:00",
+    "searched_at": "2026-12-28T20:17:04+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -351,14 +351,14 @@
   },
   {
     "name": "NBC News Now",
-    "url": "https://www.youtube.com/watch?v=NgpfFUWr7Z0",
+    "url": "https://www.youtube.com/watch?v=EwXNAwQ4c6k",
     "channel_id": "UCeY0bbntWzzVIaj2z3QigXg",
     "language": "en",
     "region": "us",
     "country": "us",
     "favorite": false,
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=2u1tIBwoSN0",
+    "dead_url": "https://www.youtube.com/watch?v=NgpfFUWr7Z0",
     "replacement_found": true,
     "key": "nbc-news-now-us"
   },
@@ -492,10 +492,12 @@
     "region": "latam",
     "country": "pe",
     "favorite": false,
-    "status": "live",
+    "status": "dead",
     "dead_url": "https://www.youtube.com/watch?v=D9rIMfZTwjE",
-    "replacement_found": true,
-    "key": "tv-libertad-pe"
+    "replacement_found": false,
+    "key": "tv-libertad-pe",
+    "searched_at": "2026-12-28T20:17:04+00:00",
+    "status_reason": "broadcast ended"
   },
   {
     "name": "Yonhap News TV",
@@ -532,7 +534,7 @@
     "dead_url": "https://www.youtube.com/watch?v=uByvKGE6XUk",
     "replacement_found": false,
     "key": "1-1-ukraine-ua",
-    "searched_at": "2026-12-27T16:33:53+00:00",
+    "searched_at": "2026-12-28T20:17:04+00:00",
     "status_reason": "broadcast ended"
   },
   {
@@ -548,14 +550,14 @@
   },
   {
     "name": "KTN Kenya",
-    "url": "https://www.youtube.com/watch?v=8ptxgAEhUFM",
+    "url": "https://www.youtube.com/watch?v=jnqEb8_IH_A",
     "channel_id": "UCKVsdeoHExltrWMuK0hOWmg",
     "language": "en",
     "region": "africa",
     "country": "ke",
     "favorite": false,
     "status": "live",
-    "dead_url": "https://www.youtube.com/watch?v=Pom2KN43cMU",
+    "dead_url": "https://www.youtube.com/watch?v=8ptxgAEhUFM",
     "replacement_found": true,
     "key": "ktn-kenya-ke"
   },
@@ -584,7 +586,7 @@
     "dead_url": "https://www.youtube.com/watch?v=RJz_Fy8L36s",
     "replacement_found": false,
     "key": "cbs-news-us",
-    "searched_at": "2026-12-27T16:33:53+00:00",
+    "searched_at": "2026-12-28T20:17:04+00:00",
     "status_reason": "broadcast ended"
   },
   {
